@@ -1,0 +1,51 @@
+{
+  "chunks": 5184,
+  "above_ocean": 14663167,
+  "bounds": [
+    [
+      -563,
+      -54,
+      -399
+    ],
+    [
+      563,
+      1040,
+      394
+    ]
+  ],
+  "end_rods": 11864,
+  "glass": 604809,
+  "size": [
+    1127,
+    1095,
+    794
+  ],
+  "blocks": {
+    "deepslate_tiles": 2088,
+    "polished_deepslate": 118613,
+    "yellow_terracotta": 32614,
+    "red_concrete": 28778,
+    "red_nether_bricks": 399363,
+    "dark_oak_wood": 2160,
+    "blackstone": 1853098,
+    "dark_oak_stairs[facing=south]": 1560,
+    "end_rod": 7416,
+    "end_rod[facing=down]": 3874,
+    "end_rod[facing=east]": 143,
+    "end_rod[facing=west]": 143,
+    "end_rod[facing=north]": 146,
+    "end_rod[facing=south]": 142,
+    "polished_blackstone_bricks": 6136140,
+    "obsidian": 178615,
+    "nether_bricks": 4309307,
+    "red_stained_glass": 575635,
+    "red_wool": 233624,
+    "magma_block": 561618,
+    "shroomlight": 90404,
+    "orange_stained_glass": 29174,
+    "polished_blackstone_brick_stairs[facing=north]": 3412,
+    "polished_blackstone_brick_slab": 892,
+    "gilded_blackstone": 91388,
+    "yellow_concrete": 2820
+  }
+}
